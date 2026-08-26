@@ -1,0 +1,44 @@
+# --- Raw data (privacy) ---
+WannaBikeRaw_tm12-2025/
+
+# --- Course / lecture materials (copyright) ---
+BI slaytları/
+BPM/bibliotheek/
+BPM/IA/bib_IA/
+
+# --- AI working files ---
+CLAUDE.md
+BPM/CLAUDE.md
+BPM/claude_noteboek.md
+ETL-Aciklama-StoomExpress.md
+
+# --- Personal learning notes ---
+leernotities_kernfase.md
+DM/scrum_dm.md
+DM/voor_na_analyse.md
+DM/brononderzoek_bevindingen.md
+BMO_gökhan_öztürk/bmo_gökhan/feedback_aanvullingen.md
+
+# --- Private communications ---
+hanneke_email*
+
+# --- School assessment materials ---
+Rubric-Kernfase2024.pdf
+Rubric_Kernfase2024.md
+portfolio_kernfase_MIW_voorbeeld_anonym.pdf
+Vragen_Voor_Frank.md
+Vragen_Voor_Frank.pdf
+wannabike_model.pdf
+wannabike_model_a.pdf
+
+# --- Duplicate working folders (clean versions used instead) ---
+BPM/
+BPM/IA/
+
+# --- Windows / OS ---
+Thumbs.db
+desktop.ini
+*.DS_Store
+
+# --- Portfolio build script (internal) ---
+Portfolio/build_portfolio.ps1
