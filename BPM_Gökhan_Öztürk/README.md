@@ -71,12 +71,4 @@ Root-cause analyse: waarom zijn de écobonus-data onbetrouwbaar?
 
 ---
 
-## Bijlagen
-
-![Bijlage 1 — BPMN Registratie (vergroot)](assets/Bijlage1_BPMN_Registratie.png)
-
-![Bijlage 2 — BPMN Controle (vergroot)](assets/Bijlage2_BPMN_Controle.png)
-
----
-
 *Onderdeel van het volledige WannaBike portfolio — zie [hoofdpagina](../README.md)*
