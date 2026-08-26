@@ -42,3 +42,16 @@ desktop.ini
 
 # --- Portfolio build script (internal) ---
 Portfolio/build_portfolio.ps1
+
+# --- Course PDF materials (copyright) ---
+DWH/Datawarehousing\ -\ Zelfstudiewijzer.pdf
+
+# --- Personal method notes (not portfolio content) ---
+IA_Gökhan_Öztürk/methode/
+
+# --- AI verantwoording (intern) ---
+**/verantwoording_*.md
+**/AI_verantwoording_*.md
+
+# --- DM werkbestanden (eindresultaat = rapport_dm.md) ---
+DM/rapport/sectie_*.md
